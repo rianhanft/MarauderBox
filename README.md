@@ -16,7 +16,7 @@
 
 ## Installation
 
-OFFICIAL RECOMMENDED ONLINE FLASHER - (https://rianhanft.github.io/MarauderBox/)
+OFFICIAL RECOMMENDED ONLINE FLASHER - https://rianhanft.github.io/MarauderBox/
 
 Other method(s):
 
