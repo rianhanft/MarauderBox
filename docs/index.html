@@ -42,10 +42,18 @@
     display: inline-flex; align-items: center; gap: 10px;
     font-weight: 800; letter-spacing: .3px; font-size: 27px;
   }
+  .logo-mark {
+    width: 54px; height: 54px; flex: 0 0 auto;
+    display: grid; place-items: center;
+    border: 1px solid rgba(89, 238, 213, .38);
+    border-radius: 15px;
+    background: linear-gradient(145deg, rgba(89, 238, 213, .09), rgba(171, 140, 255, .1));
+    box-shadow: inset 0 0 18px rgba(89, 238, 213, .06), 0 5px 18px rgba(0, 0, 0, .18);
+  }
   /* MarauderBox cat-in-a-box emblem (from the firmware's CatLogo.h), filled
      with the brand gradient via an alpha mask. */
   .logo .box {
-    width: 44px; height: 50px; flex: 0 0 auto;
+    width: 40px; height: 45px; flex: 0 0 auto;
     background: linear-gradient(135deg, var(--accent), var(--accent-2));
     -webkit-mask: url("logo.png") center / contain no-repeat;
             mask: url("logo.png") center / contain no-repeat;
@@ -144,7 +152,7 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="logo"><span class="box" role="img" aria-label="MarauderBox logo"></span> Marauder<span class="accent">Box</span></div>
+    <div class="logo"><span class="logo-mark" role="img" aria-label="MarauderBox logo"><span class="box" aria-hidden="true"></span></span> Marauder<span class="accent">Box</span></div>
     <div class="tagline">Browser web flasher — ESP32-C5 · flash over USB, no software to install</div>
     <div class="ver" id="verChip">firmware v1.3.0</div>
   </header>
