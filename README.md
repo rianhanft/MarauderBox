@@ -16,8 +16,6 @@
 
 ## Installation
 
-Start with the upstream documentation and releases:
-
 OFFICIAL RECOMMENDED ONLINE FLASHER - (https://rianhanft.github.io/MarauderBox/)
 
 Other method(s):
