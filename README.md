@@ -18,6 +18,10 @@
 
 Start with the upstream documentation and releases:
 
+OFFICIAL RECOMMENDED ONLINE FLASHER - (https://rianhanft.github.io/MarauderBox/)
+
+Other method(s):
+
 - [Official ESP32 Marauder firmware update instructions](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware)
 - [Official ESP32 Marauder releases / downloads](https://github.com/justcallmekoko/ESP32Marauder/releases)
 - [Official SD-card update instructions](https://github.com/justcallmekoko/ESP32Marauder/wiki/sd-update)
