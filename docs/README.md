@@ -3,7 +3,9 @@
 Browser flasher for MarauderBox (ESP32-C5) built on
 [esp-web-tools](https://esphome.github.io/esp-web-tools/). Users pick **Marauder
 V8** or **Marauder Mini v3** and flash over USB (Web Serial) — no software to
-install.
+install. Select a firmware version after choosing the board. Versions 1.3.1
+and 1.3.0 support browser installation; older listed versions are app-only
+downloads.
 
 ## One-time setup (enable the public page)
 
@@ -20,7 +22,9 @@ over **https** (GitHub Pages is https, so that's covered).
 - `index.html` — dark UI + board selector + `<esp-web-install-button>`.
   esp-web-tools is **pinned to 10.5.2**; don't unpin it — older releases don't
   know the `ESP32-C5` chip family and fail with "Unknown chip".
-- `manifest-v8.json`, `manifest-miniv3.json` — `chipFamily: "ESP32-C5"`, four
+- `manifest-v8.json`, `manifest-miniv3.json` — latest firmware; the
+  `manifest-*-1.3.0.json` files retain version 1.3.0. Each uses
+  `chipFamily: "ESP32-C5"`, four
   parts, offsets in **decimal** (JSON has no `0x`): `8192 / 32768 / 57344 / 65536`
   = `0x2000 / 0x8000 / 0xe000 / 0x10000`.
 - `firmware/v8/`, `firmware/miniv3/` — the four flash parts per board, served
