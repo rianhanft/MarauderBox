@@ -35,4 +35,11 @@ This project repository should retain the source tree, local libraries, build sc
 
 MarauderBox builds on open-source ESP32 Marauder / NyanBox / Marauder eternal firmware. Preserve upstream copyright notices and comply with the licenses for source files, libraries, assets, and redistributed binaries. Confirm each upstream component's license before redistributing modified or bundled versions.
 
----
+**Firmware Images:**
+---<img width="952" height="1269" alt="preview" src="https://github.com/user-attachments/assets/edc7734d-439f-448f-8ffe-35c474f5a8d0" />
+<img width="980" height="1220" alt="preview" src="https://github.com/user-attachments/assets/29c45ce7-27ba-41de-a0f3-932652588ee0" />
+<img width="926" height="1288" alt="preview" src="https://github.com/user-attachments/assets/2f54670e-0f1e-4e28-8cf1-07ffedf0fd08" />
+<img width="952" height="1265" alt="preview" src="https://github.com/user-attachments/assets/5125a316-ce48-444f-9ff8-3aff83619302" />
+<img width="924" height="1299" alt="preview" src="https://github.com/user-attachments/assets/2c72499e-3d94-4b08-99e1-1c991cdeafe5" />
+<img width="944" height="1288" alt="preview" src="https://github.com/user-attachments/assets/4aa99255-afe5-4610-bc6d-051bf5b68217" />
+
