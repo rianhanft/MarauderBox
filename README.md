@@ -1,4 +1,4 @@
-# MarauderBox for Marauder V8
+# MarauderBox for Marauder V8 & Mini v3
 
 <img width="480" height="640" alt="preview" src="https://github.com/user-attachments/assets/3e55c53f-877c-48f0-821a-afe8e6eed3f3" />
 
